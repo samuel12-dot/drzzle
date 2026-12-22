@@ -1,0 +1,2 @@
+import {site} from '../../data/projects';
+export default function About(){return <><h1 className="page-title">About</h1><section className="about"><p>I’m Drizzle, an independent motion designer and video editor based in {site.location}.</p><div><h2>Disciplines</h2>{['Motion Design','Video Editing','Product Animation','UI Animation','Commercial Explainers','Social Content'].map((x,i)=><div className="discipline" key={x}><span>0{i+1}</span>{x}</div>)}</div></section></>}

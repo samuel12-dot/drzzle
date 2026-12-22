@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.next-dev/
+out/
+.vercel/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+screenshots/
+reports/media-audit.json
