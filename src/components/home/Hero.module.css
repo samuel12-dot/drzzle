@@ -5,3 +5,4 @@
 .expanded{position:fixed!important;inset:0;z-index:100;width:100vw!important;height:100dvh;aspect-ratio:auto!important;background:#000}.expanded video{object-fit:contain!important}.exitFullscreen{position:fixed;right:20px;top:20px;z-index:101;color:white;background:#080808;border:1px solid white;padding:10px 14px;font:14px monospace}
 
 .videoSurface{cursor:pointer}.videoSurface:focus-visible{outline:3px solid #e83212;outline-offset:4px}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.largeButton:hover .icon{transform:translate(var(--mag-x,0px),var(--mag-y,0px)) scale(1.05)}.largeButton:active .icon{transform:translate(var(--mag-x,0px),var(--mag-y,0px)) scale(.96)}}

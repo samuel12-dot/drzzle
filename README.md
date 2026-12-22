@@ -9,3 +9,5 @@ Project titles, categories, full-video paths, preview paths and covers also live
 The reel file is `public/optimized/showreel-audio.mp4`. Chapter start and end times live in `src/data/showreel.ts` and must match the actual edit. Review the audio edit before publication. Replace a cover by updating its path in the project data.
 
 Development output uses `.next-dev`; production output uses `.next`. This prevents a running development server from overwriting production chunks. Restart an existing development server after changing `next.config.ts`.
+
+Regenerate the timeline preview sprite after changing the 16-second showreel with `./scripts/generate-reel-sprite.sh` (requires FFmpeg). The current sprite uses six frames per second in an 8-by-12 grid; update the frame metadata and chapter timings if the edit length changes. Shared motion durations and easing are in `src/lib/motion.ts`.
